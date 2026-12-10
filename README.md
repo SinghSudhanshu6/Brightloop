@@ -6,6 +6,10 @@ Brightloop lets a business sell subscription products, bill customers automatica
 
 It is a server-rendered Django site with Django templates, a small amount of vanilla JavaScript and CSS, and no frontend build step.
 
+## Demo video
+
+[▶ Watch the walkthrough](https://drive.google.com/file/d/1bP4pzS5xP4PvpgJ3mDGHzuMTzgob_ErU/view?usp=sharing)
+
 ## Features
 
 | Area | What it does |
